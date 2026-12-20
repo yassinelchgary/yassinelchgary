@@ -25,4 +25,8 @@ I'm a second-year doctoral researcher at the [Language, Society and Culture Stud
 - **Programming & Statistical Analysis:** Python, R, IBM SPSS
 - **NLP & Corpus Tools:** spaCy, NLTK, AntConc, LexTutor, koRpus, ...
 
+### Open-Source Tools
+- [SenseCEFR](https://github.com/NLP4Ed/SenseCEFR) — context-aware CEFR vocabulary profiler with word sense disambiguation
+- [Leximetrica](https://github.com/NLP4Ed/Leximetrica) — lexical complexity and corpus metrics analyzer
+
 For my full academic background, publications, and teaching experience, check out my [CV](https://yassinelchgary.com/cv/).
